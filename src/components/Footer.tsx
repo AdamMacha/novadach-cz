@@ -124,11 +124,11 @@ export default function Footer() {
                 © 2026 NOVADACH CZ s.r.o. Všechna práva vyhrazena. Realizace střešních a fasádních systémů pro ČR a SR od r. 1993.
               </p>
               <p className={styles.creator}>
-                Tento web vytvořilo studio{' '}
+                Vývoj a tvorba webu:{' '}
                 <a
                   href="https://www.technologio.eu/"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener"
                   className={styles.creatorLink}
                 >
                   Technologio

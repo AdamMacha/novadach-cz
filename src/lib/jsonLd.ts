@@ -352,6 +352,11 @@ export function buildGlobalOrganizationGraph(services: ServiceItem[]) {
         alternateName: ['NOVADACH Česká republika', LEGAL_NAME],
         inLanguage: 'cs-CZ',
         publisher: { '@id': ORG_ID },
+        creator: {
+          '@type': 'Organization',
+          name: 'Technologio',
+          url: 'https://www.technologio.eu/',
+        },
       },
     ],
   };
